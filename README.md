@@ -65,7 +65,19 @@ DB_PASSWORD=
 
 ### 4) Create Database
 
-Create a MySQL database named:
+Create the database in phpMyAdmin (XAMPP):
+
+```text
+http://localhost/phpmyadmin/
+```
+
+In phpMyAdmin:
+
+1. Click **New**
+2. Enter database name: `apirepository`
+3. Click **Create**
+
+Database name to use:
 
 ```text
 apirepository
