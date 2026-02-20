@@ -2,6 +2,11 @@
 
 Backend API for authentication, geolocation lookup, and search history.
 
+## Repository Links
+
+- API Repo: https://github.com/Argusxiii13/ApiRepository.git
+- Web Repo: https://github.com/Argusxiii13/WebRepository.git
+
 ## Tech Stack
 
 - PHP 8.2+
@@ -12,11 +17,18 @@ Backend API for authentication, geolocation lookup, and search history.
 
 ### 1) Prerequisites
 
+Use **XAMPP first (default setup path)** since this project was built and tested with XAMPP.
+
+Open XAMPP Control Panel and start:
+
+- Apache
+- MySQL
+
 Install and verify:
 
-- PHP 8.2+
+- PHP 8.2+ (from XAMPP PHP is recommended)
 - Composer 2+
-- MySQL (or XAMPP MySQL)
+- MySQL (XAMPP MySQL)
 
 ### 2) Install Dependencies
 
