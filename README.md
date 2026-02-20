@@ -13,11 +13,11 @@ Backend API for authentication, geolocation lookup, and search history.
 - Laravel 12
 - MySQL (XAMPP compatible)
 
-## Fresh Machine Setup (No Guesswork)
+## Setup
 
 ### 1) Prerequisites
 
-Use **XAMPP first (default setup path)** since this project was built and tested with XAMPP.
+Use XAMPP first. This project was built and tested with XAMPP.
 
 Open XAMPP Control Panel and start:
 
@@ -26,7 +26,7 @@ Open XAMPP Control Panel and start:
 
 Install and verify:
 
-- PHP 8.2+ (from XAMPP PHP is recommended)
+- PHP 8.2+ (XAMPP PHP recommended)
 - Composer 2+
 - MySQL (XAMPP MySQL)
 
@@ -107,27 +107,4 @@ http://localhost:8000/api
 
 - Email: `exam.user@example.com`
 - Password: `Password123!`
-
-## Main Endpoints
-
-- `POST /api/login`
-- `POST /api/logout`
-- `GET /api/me`
-- `GET /api/geo` (current client IP)
-- `GET /api/geo?ip={address}`
-- `GET /api/history`
-- `DELETE /api/history` (body: `{ "ids": [1,2] }`)
-
-## Login Response Codes
-
-`POST /api/login` returns:
-
-- `200` for valid credentials
-- `401` for wrong credentials
-- `422` for validation errors (missing/invalid fields)
-- `400` (or `422`) for malformed JSON payloads, never generic `500`
-
-## Important Note
-
-`/api/login` is an API endpoint (POST), not a browser page route.
 
