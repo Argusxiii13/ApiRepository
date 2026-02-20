@@ -103,8 +103,22 @@ API base URL:
 http://localhost:8000/api
 ```
 
+## Integration Requirement
+
+- Run the web app from `WebRepository` on `http://localhost:3000`.
+- Configure web API base URL to `http://localhost:8000/api` if needed.
+
 ## Seeded Login Credentials
 
 - Email: `exam.user@example.com`
 - Password: `Password123!`
+
+## Important Notes
+
+- This repository provides API endpoints only.
+
+## Common Troubleshooting
+
+- If database errors occur, confirm MySQL is running in XAMPP and `.env` values are correct.
+- If API requests fail, ensure `php artisan serve` is running on port `8000`.
 
